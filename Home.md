@@ -1,1 +1,21 @@
-Welcome to the 42-MiniRT wiki!
+<h1 align="center"> MiniRT | 
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/42/white">
+  <img alt="42" width=40 align="center" src="https://cdn.simpleicons.org/42/Black">
+ </picture>
+ Cursus 
+</h1>
+
+<div align="center">
+<img src="https://github.com/josephcheel/42-MiniRT/blob/main/Resources/Img/img6.png" width="900">
+</div>
+
+Welcome to the 42-MiniRT wiki! Here, you can discover a more in-depth explanation of the techniques utilized in the MiniRT project, as well as delve into the implementation and mathematical aspects of Ray-Tracing.
+
+## Index 
+
+
+
+
+
+
