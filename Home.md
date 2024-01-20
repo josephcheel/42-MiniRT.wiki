@@ -7,8 +7,8 @@
 </h1>
 
 <div align="center"> 
-<h4> Welcome to the 42-MiniRT wiki! Here, you can discover a more in-depth explanation of the techniques used in the MiniRT project, as well as delve into the implementation and mathematical aspects of Ray-Tracing protocol.
-</h4>
+<h5> Welcome to the 42-MiniRT wiki! Here, you can discover a more in-depth explanation of the techniques used in the MiniRT project, as well as delve into the implementation and mathematical aspects of Ray-Tracing protocol.
+</h5>
 </div>
 
 
