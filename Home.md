@@ -6,11 +6,17 @@
  Cursus 
 </h1>
 
+<div align="center"> 
+<h4> Welcome to the 42-MiniRT wiki! Here, you can discover a more in-depth explanation of the techniques used in the MiniRT project, as well as delve into the implementation and mathematical aspects of Ray-Tracing protocol.
+</h4>
+</div>
+
+
 <div align="center">
 <img src="https://github.com/josephcheel/42-MiniRT/blob/main/Resources/Img/img6.png" width="900">
 </div>
 
-Welcome to the 42-MiniRT wiki! Here, you can discover a more in-depth explanation of the techniques utilized in the MiniRT project, as well as delve into the implementation and mathematical aspects of Ray-Tracing.
+
 
 ## Index 
 
