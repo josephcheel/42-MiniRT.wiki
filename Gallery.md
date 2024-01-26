@@ -1,4 +1,7 @@
+
 <div align="center">
+
+<h3><strong>A few example scenes showing what our project can render.</strong> </h3>
 
 <img src="https://github.com/josephcheel/42-MiniRT/blob/main/Resources/Img/img1.png">
 
