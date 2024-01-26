@@ -1,0 +1,2 @@
+> [!NOTE]
+> You can find the Math calculations for intersection points in this file: [Math_Intersection.pdf](https://github.com/josephcheel/42-MiniRT/blob/87dd9a09ded69ea9fbc0ae50bf085517908b9f85/Resources/Math/Intersection%20points%20calculations.pdf)
