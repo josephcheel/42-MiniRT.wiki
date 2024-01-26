@@ -13,7 +13,7 @@
 
 
 <div align="center">
-<img src="https://github.com/josephcheel/42-MiniRT/blob/main/Resources/Img/img6.png" width="900">
+<img src="https://github.com/josephcheel/42-MiniRT/blob/main/Resources/Img/img18.png" width="900">
 </div>
 
 
