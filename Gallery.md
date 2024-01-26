@@ -1,10 +1,29 @@
 <div align="center">
 
 <img src="https://github.com/josephcheel/42-MiniRT/blob/main/Resources/Img/img1.png">
-<img src="https://github.com/josephcheel/42-MiniRT/blob/main/Resources/Img/img2.png" >
+
+***A sphere, two cones, one cylinder, and two planes with multiple lights and colored lighting.***
+
 <img src="https://github.com/josephcheel/42-MiniRT/blob/main/Resources/Img/img3.png" >
+
+***Wide shot from the first scene***
+
+
 <img src="https://github.com/josephcheel/42-MiniRT/blob/main/Resources/Img/img4.png" >
-<img src="https://github.com/josephcheel/42-MiniRT/blob/main/Resources/Img/img5.png" >
-<img src="https://github.com/josephcheel/42-MiniRT/blob/main/Resources/Img/img6.png" >
+
+***Different angle from the first scene***
+
+<img src="https://github.com/josephcheel/42-MiniRT/blob/main/Resources/Img/img2.png" >
+
+***Two sphere, one cylinder and two planes with multiple lights and colored lighting.***
+
+
+<img src="https://github.com/josephcheel/42-MiniRT/blob/main/Resources/Img/img18.png" >
+
+***Same scene but different lighting***
+
+<img src="https://github.com/josephcheel/42-MiniRT/blob/main/Resources/Img/img13.png" >
+
+***Two spheres, one cylinder and five planes with checkboard option***
 
 </div>
